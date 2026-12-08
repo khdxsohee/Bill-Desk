@@ -5,14 +5,17 @@
 
 
 
-  <p>
-    <a href="#-key-features">Key Features</a> •
-    <a href="#-modules--architecture">Modules</a> •
-    <a href="#-getting-started">Getting Started</a> •
-    <a href="#-keyboard-shortcuts">Shortcuts</a> •
-    <a href="#-cloud-sync--backup">Cloud Sync</a> •
-    <a href="#-license">License</a>
+<p>
+    <a href="https://khdxsohee.web.app/projects/bill-desk.html"><strong>Live Demo</strong></a> •
+    <a href="#key-features">Key Features</a> •
+    <a href="#modules--architecture">Modules</a> •
+    <a href="#getting-started">Getting Started</a> •
+    <a href="#keyboard-shortcuts">Shortcuts</a> •
+    <a href="#cloud-sync--backup">Cloud Sync</a> •
+    <a href="#license">License</a>
   </p>
+
+</div>
 
 </div>
 
