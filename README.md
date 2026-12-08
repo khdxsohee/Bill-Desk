@@ -21,6 +21,7 @@
 ## Overview
 
 **Bill-Desk** is a self-contained, zero-build, offline-first **Business Ledger, Invoicing, and Inventory Management Progressive Web App (PWA)** engineered inside a single-file architecture (`index.html`). Designed for small businesses, wholesalers, retailers, and independent merchants, it combines local-first data persistence via **IndexedDB** with optional multi-device **Cloud Sync**, thermal receipt printing, A4 PDF generation, WhatsApp invoice sharing, and an integrated Import Costing calculator.
+<img width="1366" height="729" alt="image" src="https://github.com/user-attachments/assets/e4598b3d-7f5d-4063-9851-e43c894e249c" />
 
 ---
 
