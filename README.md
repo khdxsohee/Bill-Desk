@@ -12,7 +12,7 @@
     <a href="#getting-started">Getting Started</a> •
     <a href="#keyboard-shortcuts">Shortcuts</a> •
     <a href="#cloud-sync--backup">Cloud Sync</a> •
-    <a href="#license">License</a>
+    <a href="https://github.com/khdxsohee/Bill-Desk/blob/main/LICENSE">License</a> •
   </p>
 
 </div>
